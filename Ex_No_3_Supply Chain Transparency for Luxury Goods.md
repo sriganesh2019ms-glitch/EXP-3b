@@ -50,12 +50,15 @@ contract LuxurySupplyChain {
 ```
 # Expected Output:
 A luxury good (e.g., a Rolex watch) is registered on-chain.
+<img width="1911" height="887" alt="image" src="https://github.com/user-attachments/assets/105d1fe8-b6c8-4a26-ac0d-ba58c7a55774" />
 
 
 Ownership is transferred at every checkpoint.
 
+<img width="1917" height="902" alt="image" src="https://github.com/user-attachments/assets/2ce20817-f796-4bcc-ba39-f092a6ccc0f3" />
 
 Buyers can check the authenticity before purchasing.
+<img width="1917" height="935" alt="image" src="https://github.com/user-attachments/assets/ce4f9736-1f09-4ae5-8d88-5f3fe97324aa" />
 
 
 # High-Level Overview:
